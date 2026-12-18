@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Srećko
 
-**QA Tester & Web Developer** from Serbia.
+**QA Tester & Full-Stack Developer** from Serbia.
 I test software for a living and build websites for fun (and for clients) — so I care about code that works *and* keeps working when users do something unexpected.
 
 🌐 Portfolio: **[mustecic.dev](https://mustecic.dev)** &nbsp;·&nbsp; 💼 [LinkedIn](https://www.linkedin.com/in/srecko-mustecic-94a799301/)
